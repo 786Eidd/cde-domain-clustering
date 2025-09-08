@@ -1,0 +1,11 @@
+numpy>=1.23
+pandas>=2.0
+scikit-learn>=1.2
+sentence-transformers>=2.2
+hdbscan>=0.8
+umap-learn>=0.5
+matplotlib>=3.5
+seaborn>=0.12
+joblib
+tqdm
+python-dotenv
